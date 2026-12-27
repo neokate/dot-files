@@ -1,0 +1,2 @@
+plugin=jorgebucaran/fisher commit=65805ab file=~/.config/fish/functions/fisher.fish file=~/.config/fish/completions/fisher.fish
+plugin=jorgebucaran/nvm.fish commit=b985458 file=~/.config/fish/functions/nvm.fish file=~/.config/fish/conf.d/nvm.fish file=~/.config/fish/completions/nvm.fish

@@ -42,7 +42,7 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
-theme = rose-pine-moon
+theme = Rose Pine Moon
 
 keybind = ctrl+space>r=reload_config
 
@@ -55,3 +55,5 @@ keybind = ctrl+space>k=goto_split:up
 keybind = ctrl+space>l=goto_split:right
 
 keybind = ctrl+space>z=toggle_split_zoom
+
+command = /opt/homebrew/bin/fish --login --interactive
